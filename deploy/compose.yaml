@@ -1,0 +1,55 @@
+# shopgoodwill-mcp - remote MCP server (read-only ShopGoodwill search) behind single-user OAuth.
+# All site-specific values come from .env next to this file (see env.example).
+#
+# Code is bind-mounted read-only from the repo's app/ -> `docker restart shopgoodwill-mcp` after a code change.
+# The image only carries dependencies, built from deploy/Dockerfile (pull_policy: build).
+# No host port: the reverse proxy reaches it over ${SGW_NETWORK} at ${SGW_IP}:8000.
+#
+# ${SGW_CONFIG_DIR}/
+#   state/    OAuth store (auth.db, hashes only) + rotated request logs
+#   secrets/  auth.env (mode 600): password hash + TOTP secret. Managed with app/ctl.py. Mounted ro.
+networks:
+  proxy:
+    external: true
+    name: ${SGW_NETWORK:?set SGW_NETWORK in .env}
+
+services:
+  shopgoodwill-mcp:
+    build:
+      context: ${SGW_REPO:?set SGW_REPO in .env}/deploy
+      dockerfile: Dockerfile
+    image: shopgoodwill-mcp:local
+    pull_policy: build
+    container_name: shopgoodwill-mcp
+    restart: unless-stopped
+    user: "${SGW_USER:-1000:1000}"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    pids_limit: 128
+    environment:
+      TZ: ${SGW_TZ:-UTC}
+      MCP_PUBLIC_URL: ${SGW_PUBLIC_URL:?set SGW_PUBLIC_URL in .env}
+      MCP_SECRETS: /secrets/auth.env
+      MCP_STATE: /state
+      MCP_TRUSTED_PROXY: ${SGW_TRUSTED_PROXY:?set SGW_TRUSTED_PROXY in .env}
+      SGW_BLOCKED_KEYWORDS: ${SGW_BLOCKED_KEYWORDS:-}
+    volumes:
+      - ${SGW_REPO}/app:/app:ro
+      - ${SGW_CONFIG_DIR:?set SGW_CONFIG_DIR in .env}/secrets:/secrets:ro
+      - ${SGW_CONFIG_DIR}/state:/state
+    networks:
+      proxy:
+        ipv4_address: ${SGW_IP:?set SGW_IP in .env}
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=5)"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 20s

@@ -1,0 +1,986 @@
+[
+ {
+  "sellerId": 2,
+  "searchFilterName": "CA, Santa Ana",
+  "searchFilterNameLong": "CA - Santa Ana - Goodwill of Orange County",
+  "pickupCity": "Santa Ana"
+ },
+ {
+  "sellerId": 352,
+  "searchFilterName": "PA, Brookville",
+  "searchFilterNameLong": "PA - Brookville - Goodwill Industries of NCPA ",
+  "pickupCity": "Brookville"
+ },
+ {
+  "sellerId": 358,
+  "searchFilterName": "TN, Kingsport",
+  "searchFilterNameLong": "TN - Kingsport - Goodwill Tenneva",
+  "pickupCity": "Kingsport"
+ },
+ {
+  "sellerId": 359,
+  "searchFilterName": "OK, Tulsa",
+  "searchFilterNameLong": "OK - Tulsa - Goodwill Industries of Tulsa, Inc.",
+  "pickupCity": "Tulsa"
+ },
+ {
+  "sellerId": 3,
+  "searchFilterName": "NM, Albuquerque",
+  "searchFilterNameLong": "NM - Albuquerque - Goodwill Industries of New Mexico",
+  "pickupCity": "ALBUQUERQUE"
+ },
+ {
+  "sellerId": 346,
+  "searchFilterName": "TN, Chattanooga",
+  "searchFilterNameLong": "TN - Chattanooga - Chattanooga Goodwill Industries Inc.",
+  "pickupCity": "Chattanooga"
+ },
+ {
+  "sellerId": 4,
+  "searchFilterName": "IN, Terre Haute",
+  "searchFilterNameLong": "IN - Terre Haute - Wabash Valley Goodwill",
+  "pickupCity": "Terre Haute"
+ },
+ {
+  "sellerId": 5,
+  "searchFilterName": "IN, Indianapolis",
+  "searchFilterNameLong": "IN - Indianapolis - Goodwill of Central & Southern Indiana",
+  "pickupCity": "Indianapolis"
+ },
+ {
+  "sellerId": 12,
+  "searchFilterName": "CA, San Diego",
+  "searchFilterNameLong": "CA - San Diego - Goodwill Industries of San Diego County",
+  "pickupCity": "San Diego"
+ },
+ {
+  "sellerId": 348,
+  "searchFilterName": "VA, Hampton",
+  "searchFilterNameLong": "VA - Hampton - Goodwill of Central & Coastal Virginia",
+  "pickupCity": "Hampton"
+ },
+ {
+  "sellerId": 15,
+  "searchFilterName": "OR, Medford",
+  "searchFilterNameLong": "OR - Medford - Southern Oregon Goodwill Industries",
+  "pickupCity": "MEDFORD"
+ },
+ {
+  "sellerId": 17,
+  "searchFilterName": "NY, Rochester",
+  "searchFilterNameLong": "NY - Rochester - Goodwill of The Finger Lakes",
+  "pickupCity": "Rochester"
+ },
+ {
+  "sellerId": 154,
+  "searchFilterName": "ND, Bismarck",
+  "searchFilterNameLong": "ND - Bismarck - Easter Seals Goodwill ND, Inc.",
+  "pickupCity": "Bismarck"
+ },
+ {
+  "sellerId": 159,
+  "searchFilterName": "ID, Boise",
+  "searchFilterNameLong": "ID - Boise - Boise Metro Goodwill",
+  "pickupCity": "Boise"
+ },
+ {
+  "sellerId": 200,
+  "searchFilterName": "VA, Richmond",
+  "searchFilterNameLong": "VA - Richmond - Goodwill of Central & Coastal Virginia",
+  "pickupCity": "Richmond"
+ },
+ {
+  "sellerId": 172,
+  "searchFilterName": "OH, Elyria",
+  "searchFilterNameLong": "OH - Elyria - Goodwill Industries of Lorain County",
+  "pickupCity": "Elyria"
+ },
+ {
+  "sellerId": 341,
+  "searchFilterName": "PA, Falls Creek",
+  "searchFilterNameLong": "PA - Falls Creek - Preston Goodwill Industries NCPA",
+  "pickupCity": "Falls Creek"
+ },
+ {
+  "sellerId": 181,
+  "searchFilterName": "NC, Statesville",
+  "searchFilterNameLong": "NC - Statesville - Goodwill Industries of Northwest North Carolina, Inc.",
+  "pickupCity": "Statesville"
+ },
+ {
+  "sellerId": 19,
+  "searchFilterName": "WA, Spokane",
+  "searchFilterNameLong": "WA - Spokane - Goodwill Industries of the Inland Northwest",
+  "pickupCity": "Spokane"
+ },
+ {
+  "sellerId": 72,
+  "searchFilterName": "GA, Columbus",
+  "searchFilterNameLong": "GA - Columbus - Goodwill Industries of the Southern Rivers",
+  "pickupCity": "Columbus"
+ },
+ {
+  "sellerId": 138,
+  "searchFilterName": "TX, Abilene",
+  "searchFilterNameLong": "TX - Abilene - Goodwill - West Texas",
+  "pickupCity": "Abilene"
+ },
+ {
+  "sellerId": 360,
+  "searchFilterName": "KY, Louisville - gwkyfindLou",
+  "searchFilterNameLong": "KY - Louisville - gwkyfindLou - Goodwill Industries of KY, Inc.",
+  "pickupCity": "n/a"
+ },
+ {
+  "sellerId": 368,
+  "searchFilterName": "OH, Dayton Auto Auction",
+  "searchFilterNameLong": "OH - Dayton - Goodwill Auto Auction of Dayton Ohio",
+  "pickupCity": "Dayton"
+ },
+ {
+  "sellerId": 140,
+  "searchFilterName": "MO, St. Louis",
+  "searchFilterNameLong": "MO - St. Louis - MERS/Missouri Goodwill Industries",
+  "pickupCity": "Jennings"
+ },
+ {
+  "sellerId": 42,
+  "searchFilterName": "DE, Wilmington",
+  "searchFilterNameLong": "DE - Wilmington - Goodwill Industries of Delaware & Delaware County, Inc.",
+  "pickupCity": "Wilmington"
+ },
+ {
+  "sellerId": 361,
+  "searchFilterName": "TN, Memphis",
+  "searchFilterNameLong": "TN - Memphis - Memphis Goodwill Incorporated",
+  "pickupCity": "Memphis"
+ },
+ {
+  "sellerId": 362,
+  "searchFilterName": "VA, Virginia Beach",
+  "searchFilterNameLong": "VA - Virginia Beach - Goodwill of Central & Coastal Virginia",
+  "pickupCity": "Virginia Beach"
+ },
+ {
+  "sellerId": 363,
+  "searchFilterName": "OK, Oklahoma City",
+  "searchFilterNameLong": "OK - Oklahoma City - Goodwill Central Oklahoma",
+  "pickupCity": "Oklahoma City"
+ },
+ {
+  "sellerId": 365,
+  "searchFilterName": "AR, Rogers",
+  "searchFilterNameLong": "AR - Rogers - Goodwill Industries of Arkansas NWA",
+  "pickupCity": "Rogers"
+ },
+ {
+  "sellerId": 371,
+  "searchFilterName": "PA - Wellsboro",
+  "searchFilterNameLong": "PA - Wellsboro - Goodwill NCPA",
+  "pickupCity": "Wellsboro"
+ },
+ {
+  "sellerId": 381,
+  "searchFilterName": "LA, New Orleans",
+  "searchFilterNameLong": "LA - New Orleans - Goodwill of Southeastern Louisiana, Inc.",
+  "pickupCity": "New Orleans"
+ },
+ {
+  "sellerId": 129,
+  "searchFilterName": "MS, Gulfport",
+  "searchFilterNameLong": "MS - Gulfport - Goodwill South Mississippi",
+  "pickupCity": "Gulfport"
+ },
+ {
+  "sellerId": 377,
+  "searchFilterName": "NC, Charlotte",
+  "searchFilterNameLong": "NC - Charlotte - Goodwill Industries of the Southern Piedmont",
+  "pickupCity": "Charlotte"
+ },
+ {
+  "sellerId": 147,
+  "searchFilterName": "NV, Las Vegas",
+  "searchFilterNameLong": "NV - Las Vegas - Goodwill of Southern Nevada",
+  "pickupCity": "Las Vegas"
+ },
+ {
+  "sellerId": 132,
+  "searchFilterName": "IL, Springfield",
+  "searchFilterNameLong": "IL - Springfield - Land of Lincoln Goodwill",
+  "pickupCity": "Springfield"
+ },
+ {
+  "sellerId": 357,
+  "searchFilterName": "IN, Fort Wayne",
+  "searchFilterNameLong": "IN - Fort Wayne - Goodwill Industries of Northeast Indiana - State, Inc.",
+  "pickupCity": "Fort Wayne"
+ },
+ {
+  "sellerId": 136,
+  "searchFilterName": "NJ, Bellmawr",
+  "searchFilterNameLong": "NJ - Bellmawr - Goodwill Industries of Southern NJ & Philadelphia",
+  "pickupCity": "Bellmawr"
+ },
+ {
+  "sellerId": 6,
+  "searchFilterName": "OH, Wooster",
+  "searchFilterNameLong": "OH - Wooster - Goodwill Industries of Wayne and Holmes Counties, Inc.",
+  "pickupCity": "Wooster"
+ },
+ {
+  "sellerId": 366,
+  "searchFilterName": "PA, Falls Creek Books",
+  "searchFilterNameLong": "PA - Falls Creek - Books Goodwill NCPA ",
+  "pickupCity": "Falls Creek"
+ },
+ {
+  "sellerId": 387,
+  "searchFilterName": "PR, Puerto Rico",
+  "searchFilterNameLong": "PR - Puerto Rico - Goodwill de Puerto Rico",
+  "pickupCity": "Bayamon"
+ },
+ {
+  "sellerId": 7,
+  "searchFilterName": "LA, Shreveport",
+  "searchFilterNameLong": "LA - Shreveport - Goodwill of North Louisiana",
+  "pickupCity": "BOSSIER CITY"
+ },
+ {
+  "sellerId": 144,
+  "searchFilterName": "TX, Waco",
+  "searchFilterNameLong": "TX - Waco - Heart of Texas Goodwill",
+  "pickupCity": "Waco"
+ },
+ {
+  "sellerId": 196,
+  "searchFilterName": "MI, Detroit",
+  "searchFilterNameLong": "MI - Detroit - Goodwill Industries of Greater Detroit",
+  "pickupCity": "Detroit"
+ },
+ {
+  "sellerId": 21,
+  "searchFilterName": "OH, Sandusky",
+  "searchFilterNameLong": "OH - Sandusky - Goodwill Industries of Erie, Huron, Ottawa and Sandusky Counties, Inc.",
+  "pickupCity": "Bellevue"
+ },
+ {
+  "sellerId": 22,
+  "searchFilterName": "SC, Greenville",
+  "searchFilterNameLong": "SC - Greenville - Goodwill Industries of Upstate/Midlands South Carolina",
+  "pickupCity": "Greenville"
+ },
+ {
+  "sellerId": 25,
+  "searchFilterName": "KY, Lexington",
+  "searchFilterNameLong": "KY - Lexington - Goodwill Industries of Kentucky",
+  "pickupCity": "n/a"
+ },
+ {
+  "sellerId": 26,
+  "searchFilterName": "CA, Oxnard",
+  "searchFilterNameLong": "CA - Oxnard - Goodwill Industries of Ventura and Santa Barbara Counties",
+  "pickupCity": "Oxnard"
+ },
+ {
+  "sellerId": 146,
+  "searchFilterName": "PA, Dubois",
+  "searchFilterNameLong": "PA - Dubois - Corbet Goodwill Industries of NCPA",
+  "pickupCity": "DuBois"
+ },
+ {
+  "sellerId": 135,
+  "searchFilterName": "IL, Rockford",
+  "searchFilterNameLong": "IL - Rockford - Goodwill Industries of Northern Illinois",
+  "pickupCity": "Rockford (unless otherwise noted in listing)"
+ },
+ {
+  "sellerId": 27,
+  "searchFilterName": "OH, Akron",
+  "searchFilterNameLong": "OH - Akron - Goodwill Industries of Akron, Ohio, Inc.",
+  "pickupCity": "Akron"
+ },
+ {
+  "sellerId": 29,
+  "searchFilterName": "WI, Racine",
+  "searchFilterNameLong": "WI - Racine - Goodwill of Greater Milwaukee and Chicago",
+  "pickupCity": "Racine"
+ },
+ {
+  "sellerId": 31,
+  "searchFilterName": "WV, Huntington",
+  "searchFilterNameLong": "WV - Huntington - Goodwill Industries of KYOWVA Area, Inc.",
+  "pickupCity": "Barboursville"
+ },
+ {
+  "sellerId": 382,
+  "searchFilterName": "RI - Providence",
+  "searchFilterNameLong": "RI - Providence - Goodwill Industries of Southern New England, Inc.",
+  "pickupCity": "Providence"
+ },
+ {
+  "sellerId": 383,
+  "searchFilterName": "FL, Fort Myers Books",
+  "searchFilterNameLong": "FL - Fort Myers Books - Goodwill Industries of SWFL",
+  "pickupCity": "Fort Myers"
+ },
+ {
+  "sellerId": 385,
+  "searchFilterName": "NC, Conover",
+  "searchFilterNameLong": "NC - Conover - Goodwill Industries of Northwest North Carolina, Inc.",
+  "pickupCity": "Conover"
+ },
+ {
+  "sellerId": 32,
+  "searchFilterName": "OH, Newark",
+  "searchFilterNameLong": "OH - Newark - Licking/Knox Goodwill Industries, Inc.",
+  "pickupCity": "Newark"
+ },
+ {
+  "sellerId": 34,
+  "searchFilterName": "FL, West Palm Beach",
+  "searchFilterNameLong": "FL - West Palm Beach - Goodwill Industries of the Palm Beaches",
+  "pickupCity": "West Palm Beach"
+ },
+ {
+  "sellerId": 176,
+  "searchFilterName": "FL, Tallahassee",
+  "searchFilterNameLong": "FL - Tallahassee - Goodwill Industries - Big Bend, Inc.",
+  "pickupCity": "Tallahassee"
+ },
+ {
+  "sellerId": 8,
+  "searchFilterName": "OR, Hillsboro",
+  "searchFilterNameLong": "OR - Hillsboro - Goodwill Industries of the Columbia Willamette",
+  "pickupCity": "Hillsboro"
+ },
+ {
+  "sellerId": 9,
+  "searchFilterName": "MI, Grand Rapids",
+  "searchFilterNameLong": "MI - Grand Rapids - Goodwill of Greater Grand Rapids",
+  "pickupCity": "Grandville"
+ },
+ {
+  "sellerId": 47,
+  "searchFilterName": "FL, Jacksonville",
+  "searchFilterNameLong": "FL - Jacksonville - Goodwill Industries of North Florida",
+  "pickupCity": "Jacksonville"
+ },
+ {
+  "sellerId": 89,
+  "searchFilterName": "MI, Traverse City",
+  "searchFilterNameLong": "MI - Traverse City - Goodwill Northern Michigan",
+  "pickupCity": "Traverse City"
+ },
+ {
+  "sellerId": 10,
+  "searchFilterName": "IA, Cedar Rapids",
+  "searchFilterNameLong": "IA - Cedar Rapids - Goodwill of the Heartland",
+  "pickupCity": "Cedar Rapids"
+ },
+ {
+  "sellerId": 30,
+  "searchFilterName": "PA, Berwyn",
+  "searchFilterNameLong": "PA - Berwyn - Goodwill Keystone Area - Berwyn",
+  "pickupCity": "Berwyn"
+ },
+ {
+  "sellerId": 177,
+  "searchFilterName": "SC, North Charleston",
+  "searchFilterNameLong": "SC - North Charleston - Palmetto Goodwill",
+  "pickupCity": "North Charleston"
+ },
+ {
+  "sellerId": 127,
+  "searchFilterName": "NY, Buffalo",
+  "searchFilterNameLong": "NY - Buffalo - Goodwill Industries of Western New York",
+  "pickupCity": "Buffalo"
+ },
+ {
+  "sellerId": 11,
+  "searchFilterName": "MD, Baltimore",
+  "searchFilterNameLong": "MD - Baltimore - Goodwill Industries of the Chesapeake, Inc.",
+  "pickupCity": "Baltimore"
+ },
+ {
+  "sellerId": 13,
+  "searchFilterName": "AR, Little Rock",
+  "searchFilterNameLong": "AR - Little Rock - Goodwill Industries of Arkansas, Inc.",
+  "pickupCity": "Little Rock"
+ },
+ {
+  "sellerId": 16,
+  "searchFilterName": "FL, Fort Lauderdale",
+  "searchFilterNameLong": "FL - Fort Lauderdale - Goodwill Industries of South Florida",
+  "pickupCity": "Multiple Stores"
+ },
+ {
+  "sellerId": 18,
+  "searchFilterName": "PA, Pittsburgh",
+  "searchFilterNameLong": "PA - Pittsburgh - Goodwill of Southwestern Pennsylvania",
+  "pickupCity": "Pittsburgh"
+ },
+ {
+  "sellerId": 20,
+  "searchFilterName": "KS, Wichita",
+  "searchFilterNameLong": "KS - Wichita - Goodwill Industries of Kansas INC.",
+  "pickupCity": "Wichita"
+ },
+ {
+  "sellerId": 23,
+  "searchFilterName": "TX, Beaumont",
+  "searchFilterNameLong": "TX - Beaumont - Goodwill Industries of Southeast Texas",
+  "pickupCity": "Beaumont"
+ },
+ {
+  "sellerId": 179,
+  "searchFilterName": "PA, Scranton",
+  "searchFilterNameLong": "PA - Scranton - Goodwill Industries of Northeastern Pennsylvania",
+  "pickupCity": "Scranton"
+ },
+ {
+  "sellerId": 174,
+  "searchFilterName": "CT, Hamden",
+  "searchFilterNameLong": "CT - Hamden - Goodwill Southern New England, Inc.",
+  "pickupCity": "Hamden"
+ },
+ {
+  "sellerId": 178,
+  "searchFilterName": "MS, Clinton",
+  "searchFilterNameLong": "MS - Clinton - Goodwill Industries of Mississippi",
+  "pickupCity": "Clinton"
+ },
+ {
+  "sellerId": 162,
+  "searchFilterName": "CA, Sacramento",
+  "searchFilterNameLong": "CA - Sacramento - Goodwill Industries Sacramento Valley",
+  "pickupCity": "West Sacramento"
+ },
+ {
+  "sellerId": 170,
+  "searchFilterName": "CA, Costa Mesa",
+  "searchFilterNameLong": "CA - Costa Mesa - Goodwill of Orange County - Development",
+  "pickupCity": "Ecommerce Pickup City"
+ },
+ {
+  "sellerId": 199,
+  "searchFilterName": "PA, Harrisburg",
+  "searchFilterNameLong": "PA - Harrisburg - Goodwill Keystone Area - Harrisburg",
+  "pickupCity": "None"
+ },
+ {
+  "sellerId": 180,
+  "searchFilterName": "ON, London",
+  "searchFilterNameLong": "ON - London - Goodwill Industries Ontario Great Lakes, Canada",
+  "pickupCity": "London"
+ },
+ {
+  "sellerId": 195,
+  "searchFilterName": "GA, Macon",
+  "searchFilterNameLong": "GA - Macon - Goodwill Industries of Middle Georgia",
+  "pickupCity": "Macon"
+ },
+ {
+  "sellerId": 163,
+  "searchFilterName": "SD, Sioux Falls",
+  "searchFilterNameLong": "SD - Sioux Falls - Goodwill of the Great Plains - Sioux Falls, South Dakota",
+  "pickupCity": "Sioux Falls"
+ },
+ {
+  "sellerId": 182,
+  "searchFilterName": "NE, Grand Island",
+  "searchFilterNameLong": "NE - Grand Island - Goodwill Industries of Greater Nebraska, Inc.",
+  "pickupCity": "Grand Island"
+ },
+ {
+  "sellerId": 185,
+  "searchFilterName": "TX, Houston",
+  "searchFilterNameLong": "TX - Houston - Goodwill Houston",
+  "pickupCity": "Cypress"
+ },
+ {
+  "sellerId": 188,
+  "searchFilterName": "OK, Lawton",
+  "searchFilterNameLong": "OK - Lawton - Goodwill Industries of Southwest Oklahoma & North Texas",
+  "pickupCity": "Lawton"
+ },
+ {
+  "sellerId": 191,
+  "searchFilterName": "VA, Salem",
+  "searchFilterNameLong": "VA - Salem - Goodwill Industries of the Valleys",
+  "pickupCity": "Salem"
+ },
+ {
+  "sellerId": 338,
+  "searchFilterName": "TX, Sherman",
+  "searchFilterNameLong": "TX - Sherman - Goodwill Industries of NE Texas",
+  "pickupCity": "SHERMAN"
+ },
+ {
+  "sellerId": 193,
+  "searchFilterName": "SC, Columbia",
+  "searchFilterNameLong": "SC - Columbia - Goodwill Industries of Upstate/Midlands South Carolina",
+  "pickupCity": "Columbia"
+ },
+ {
+  "sellerId": 384,
+  "searchFilterName": "FL, Fort Myers Jewelry",
+  "searchFilterNameLong": "FL - Fort Myers Jewelry - Goodwill Industries of SWFL",
+  "pickupCity": "Fort Myers"
+ },
+ {
+  "sellerId": 28,
+  "searchFilterName": "OH, Oregon",
+  "searchFilterNameLong": "OH - Oregon - Goodwill Industries of Northwest Ohio",
+  "pickupCity": "Oregon"
+ },
+ {
+  "sellerId": 33,
+  "searchFilterName": "NY, New York",
+  "searchFilterNameLong": "NJ- South Hackensack",
+  "pickupCity": "New York"
+ },
+ {
+  "sellerId": 43,
+  "searchFilterName": "TX, Austin",
+  "searchFilterNameLong": "TX - Austin - Goodwill Industries of Central Texas",
+  "pickupCity": "Austin"
+ },
+ {
+  "sellerId": 102,
+  "searchFilterName": "IA, Des Moines",
+  "searchFilterNameLong": "IA - Des Moines - Goodwill of Central Iowa",
+  "pickupCity": "Des Moines"
+ },
+ {
+  "sellerId": 46,
+  "searchFilterName": "NC, Greensboro",
+  "searchFilterNameLong": "NC - Greensboro - Goodwill Industries of Central North Carolina, Inc.",
+  "pickupCity": "Greensboro"
+ },
+ {
+  "sellerId": 117,
+  "searchFilterName": "TN, Nashville",
+  "searchFilterNameLong": "TN - Nashville - Goodwill Industries of Middle Tennessee, Inc.",
+  "pickupCity": "Nashville"
+ },
+ {
+  "sellerId": 50,
+  "searchFilterName": "IN, South Bend",
+  "searchFilterNameLong": "IN - South Bend - Goodwill Industries of Michiana, Inc.",
+  "pickupCity": "South Bend"
+ },
+ {
+  "sellerId": 48,
+  "searchFilterName": "WA, Seattle",
+  "searchFilterNameLong": "WA - Seattle - Evergreen Goodwill of Northwest Washington",
+  "pickupCity": "Seattle"
+ },
+ {
+  "sellerId": 49,
+  "searchFilterName": "CA, Stockton",
+  "searchFilterNameLong": "CA - Stockton - Goodwill Industries of San Joaquin Valley, Inc.",
+  "pickupCity": "Stockton"
+ },
+ {
+  "sellerId": 53,
+  "searchFilterName": "AL, Mobile",
+  "searchFilterNameLong": "AL - Mobile - Goodwill Easter Seals of the Gulf Coast, Inc.",
+  "pickupCity": "Mobile"
+ },
+ {
+  "sellerId": 55,
+  "searchFilterName": "MI, Adrian",
+  "searchFilterNameLong": "MI - Adrian - Goodwill Industries of Southeastern MI, Inc.",
+  "pickupCity": "Adrian"
+ },
+ {
+  "sellerId": 59,
+  "searchFilterName": "OR, Eugene",
+  "searchFilterNameLong": "OR - Eugene - Goodwill Industries of Lane & South Coast Counties",
+  "pickupCity": "Eugene"
+ },
+ {
+  "sellerId": 56,
+  "searchFilterName": "WV, Charleston",
+  "searchFilterNameLong": "WV - Charleston - Goodwill Industries of the Summit",
+  "pickupCity": "Charleston"
+ },
+ {
+  "sellerId": 344,
+  "searchFilterName": "OH, Zanesville",
+  "searchFilterNameLong": "OH - Zanesville - Zanesville Welfare Organization and Goodwill Industries, Inc.",
+  "pickupCity": "Zanesville"
+ },
+ {
+  "sellerId": 57,
+  "searchFilterName": "CA, Long Beach",
+  "searchFilterNameLong": "CA - Long Beach - Goodwill of Southern Los Angeles County",
+  "pickupCity": "Long Beach"
+ },
+ {
+  "sellerId": 60,
+  "searchFilterName": "PA, Reading",
+  "searchFilterNameLong": "PA - Reading - Goodwill Keystone Area - Reading",
+  "pickupCity": "Reading"
+ },
+ {
+  "sellerId": 62,
+  "searchFilterName": "CA, South San Francisco",
+  "searchFilterNameLong": "CA - South San Francisco - Goodwill Industries of San Francisco",
+  "pickupCity": "South San Francisco"
+ },
+ {
+  "sellerId": 66,
+  "searchFilterName": "FL, Tampa",
+  "searchFilterNameLong": "FL - Tampa - Goodwill-Suncoast",
+  "pickupCity": "Tampa"
+ },
+ {
+  "sellerId": 111,
+  "searchFilterName": "ME, Portland",
+  "searchFilterNameLong": "ME - Portland - Goodwill of Northern New England",
+  "pickupCity": "Portland"
+ },
+ {
+  "sellerId": 376,
+  "searchFilterName": "VA, Woodbridge",
+  "searchFilterNameLong": "VA - Woodbridge - Goodwill of Greater Washington D.C.",
+  "pickupCity": "n/a"
+ },
+ {
+  "sellerId": 386,
+  "searchFilterName": "OH, Newark",
+  "searchFilterNameLong": "OH - Newark - Goodwill Newark Ohio",
+  "pickupCity": "Newark"
+ },
+ {
+  "sellerId": 68,
+  "searchFilterName": "MI, Charlotte",
+  "searchFilterNameLong": "MI - Charlotte - Goodwill Industries of Central Michigan's Heartland",
+  "pickupCity": "Charlotte"
+ },
+ {
+  "sellerId": 69,
+  "searchFilterName": "MD, Frederick",
+  "searchFilterNameLong": "MD - Frederick - Goodwill Monocacy Valley",
+  "pickupCity": "Frederick"
+ },
+ {
+  "sellerId": 71,
+  "searchFilterName": "CA, Bakersfield",
+  "searchFilterNameLong": "CA - Bakersfield - Goodwill South Central California",
+  "pickupCity": "Bakersfield"
+ },
+ {
+  "sellerId": 148,
+  "searchFilterName": "AZ, Tucson",
+  "searchFilterNameLong": "AZ - Tucson - Goodwill Industries of Southern Arizona",
+  "pickupCity": "Tucson"
+ },
+ {
+  "sellerId": 74,
+  "searchFilterName": "TX, Lufkin",
+  "searchFilterNameLong": "TX - Lufkin - Goodwill Industries of Central East Texas, Inc.",
+  "pickupCity": "Lufkin"
+ },
+ {
+  "sellerId": 367,
+  "searchFilterName": "KY, Bowling Green",
+  "searchFilterNameLong": "KY - Bowling Green - Goodwill Industries of Kentucky ",
+  "pickupCity": "n/a"
+ },
+ {
+  "sellerId": 54,
+  "searchFilterName": "OH, Dayton",
+  "searchFilterNameLong": "OH - Dayton - Goodwill Easter Seals Miami Valley",
+  "pickupCity": "DAYTON"
+ },
+ {
+  "sellerId": 58,
+  "searchFilterName": "MO, Blue Springs",
+  "searchFilterNameLong": "MO - Blue Springs - Goodwill of Western Missouri & Eastern Kansas",
+  "pickupCity": "Blue Springs"
+ },
+ {
+  "sellerId": 339,
+  "searchFilterName": "GA, Atlanta",
+  "searchFilterNameLong": "GA - Atlanta - Goodwill of North Georgia",
+  "pickupCity": "Norcross"
+ },
+ {
+  "sellerId": 90,
+  "searchFilterName": "IL, East Peoria",
+  "searchFilterNameLong": "IL - East Peoria - Goodwill Industries of Central Illinois, Inc.",
+  "pickupCity": "Peoria"
+ },
+ {
+  "sellerId": 78,
+  "searchFilterName": "CA, Los Angeles",
+  "searchFilterNameLong": "CA - Los Angeles - Goodwill Southern California",
+  "pickupCity": "Los Angeles"
+ },
+ {
+  "sellerId": 130,
+  "searchFilterName": "OH, Cincinnati",
+  "searchFilterNameLong": "OH - Cincinnati - Ohio Valley Goodwill Industries",
+  "pickupCity": "Cincinnati"
+ },
+ {
+  "sellerId": 137,
+  "searchFilterName": "IA, Sioux City",
+  "searchFilterNameLong": "IA - Sioux City - Goodwill of the Great Plains - Sioux City, Iowa",
+  "pickupCity": "Sioux City"
+ },
+ {
+  "sellerId": 85,
+  "searchFilterName": "MI, Port Huron",
+  "searchFilterNameLong": "MI - Port Huron - Goodwill Industries of St. Clair County (Goodwill SCC)",
+  "pickupCity": "Port Huron"
+ },
+ {
+  "sellerId": 80,
+  "searchFilterName": "NC, Gastonia",
+  "searchFilterNameLong": "NC - Gastonia - Goodwill Industries of the Southern Piedmont",
+  "pickupCity": "Gastonia"
+ },
+ {
+  "sellerId": 84,
+  "searchFilterName": "OH, Youngstown",
+  "searchFilterNameLong": "OH - Youngstown - Youngstown Area Goodwill Industries, Inc.",
+  "pickupCity": "Youngstown"
+ },
+ {
+  "sellerId": 87,
+  "searchFilterName": "OH, Cleveland",
+  "searchFilterNameLong": "OH - Cleveland - Goodwill Industries of Greater Cleveland & East Central Ohio",
+  "pickupCity": "Cleveland / Canton"
+ },
+ {
+  "sellerId": 122,
+  "searchFilterName": "WA, Tacoma",
+  "searchFilterNameLong": "WA - Tacoma - Goodwill of the Olympics and Rainier Region",
+  "pickupCity": "Tacoma"
+ },
+ {
+  "sellerId": 86,
+  "searchFilterName": "MI, Muskegon",
+  "searchFilterNameLong": "MI - Muskegon - Goodwill Industries of West Michigan, Inc.",
+  "pickupCity": "Muskegon"
+ },
+ {
+  "sellerId": 75,
+  "searchFilterName": "CA, Salinas",
+  "searchFilterNameLong": "CA - Salinas - Goodwill Central Coast",
+  "pickupCity": "Salinas"
+ },
+ {
+  "sellerId": 119,
+  "searchFilterName": "CA, San Jose",
+  "searchFilterNameLong": "CA - San Jose - Goodwill of Silicon Valley",
+  "pickupCity": "San Jose"
+ },
+ {
+  "sellerId": 63,
+  "searchFilterName": "TX, Fort Worth",
+  "searchFilterNameLong": "TX - Fort Worth - Goodwill Industries of Fort Worth",
+  "pickupCity": "Fort Worth"
+ },
+ {
+  "sellerId": 73,
+  "searchFilterName": "CO, Colorado Springs",
+  "searchFilterNameLong": "CO - Colorado Springs - Goodwill of Colorado",
+  "pickupCity": "Colorado Springs"
+ },
+ {
+  "sellerId": 77,
+  "searchFilterName": "MI, Kalamazoo",
+  "searchFilterNameLong": "MI - Kalamazoo - Goodwill Industries of Southwestern Michigan",
+  "pickupCity": "Kalamazoo"
+ },
+ {
+  "sellerId": 81,
+  "searchFilterName": "FL, Fort Myers",
+  "searchFilterNameLong": "FL - Fort Myers - Goodwill Industries of SW Florida, Inc.",
+  "pickupCity": "Fort Myers"
+ },
+ {
+  "sellerId": 97,
+  "searchFilterName": "OH, Ashtabula",
+  "searchFilterNameLong": "OH - Ashtabula - Goodwill of Ashtabula, Inc.",
+  "pickupCity": "Erie"
+ },
+ {
+  "sellerId": 133,
+  "searchFilterName": "TX, Corpus Christi",
+  "searchFilterNameLong": "TX - Corpus Christi - Goodwill Industries of South Texas",
+  "pickupCity": "Corpus Christi"
+ },
+ {
+  "sellerId": 155,
+  "searchFilterName": "WA, Pasco",
+  "searchFilterNameLong": "WA - Pasco - Goodwill Industries of the Columbia, Inc.",
+  "pickupCity": " "
+ },
+ {
+  "sellerId": 98,
+  "searchFilterName": "GA, Savannah",
+  "searchFilterNameLong": "GA - Savannah - Goodwill Southeast Georgia",
+  "pickupCity": "Pooler"
+ },
+ {
+  "sellerId": 100,
+  "searchFilterName": "TX, El Paso",
+  "searchFilterNameLong": "TX - El Paso - Shopgoodwill of El Paso",
+  "pickupCity": "El Paso"
+ },
+ {
+  "sellerId": 101,
+  "searchFilterName": "TX, Tyler",
+  "searchFilterNameLong": "TX - Tyler - Goodwill Industries of East Texas, Inc.",
+  "pickupCity": "Tyler"
+ },
+ {
+  "sellerId": 342,
+  "searchFilterName": "SC, Union",
+  "searchFilterNameLong": "SC - Union - Goodwill Industries of Upstate/Midlands South Carolina - UNION",
+  "pickupCity": "Union"
+ },
+ {
+  "sellerId": 103,
+  "searchFilterName": "OH, Marion",
+  "searchFilterNameLong": "OH - Marion- Marion Goodwill Industries",
+  "pickupCity": "Marion"
+ },
+ {
+  "sellerId": 106,
+  "searchFilterName": "MN, Brooklyn Park",
+  "searchFilterNameLong": "MN - Brooklyn Park - Goodwill-Easter Seals MN",
+  "pickupCity": "Brooklyn Park"
+ },
+ {
+  "sellerId": 107,
+  "searchFilterName": "OH, Columbus",
+  "searchFilterNameLong": "OH - Columbus - Goodwill Columbus",
+  "pickupCity": "Columbus"
+ },
+ {
+  "sellerId": 108,
+  "searchFilterName": "WI, Madison",
+  "searchFilterNameLong": "WI - Madison - Goodwill Industries of South Central Wisconsin, Inc.",
+  "pickupCity": "Madison"
+ },
+ {
+  "sellerId": 115,
+  "searchFilterName": "HI, Honolulu",
+  "searchFilterNameLong": "HI - Honolulu - Goodwill Hawaii",
+  "pickupCity": "Honolulu"
+ },
+ {
+  "sellerId": 343,
+  "searchFilterName": "CT, Bridgeport",
+  "searchFilterNameLong": "CT - Bridgeport - Goodwill of Western & Northern CT",
+  "pickupCity": "Bridgeport"
+ },
+ {
+  "sellerId": 345,
+  "searchFilterName": "PA, DuBois",
+  "searchFilterNameLong": "PA - Dubois Tipp Street - Goodwill NCPA",
+  "pickupCity": "DuBois"
+ },
+ {
+  "sellerId": 118,
+  "searchFilterName": "NE, Omaha",
+  "searchFilterNameLong": "NE - Omaha - Goodwill Industries Serving Eastern Nebraska & Southwest Iowa",
+  "pickupCity": "Omaha"
+ },
+ {
+  "sellerId": 120,
+  "searchFilterName": "CA, Santa Rosa",
+  "searchFilterNameLong": "CA - Santa Rosa - Goodwill Industries of the Redwood Empire",
+  "pickupCity": "Santa Rosa"
+ },
+ {
+  "sellerId": 114,
+  "searchFilterName": "MI, Flint",
+  "searchFilterNameLong": "MI - Flint - Goodwill Industries of Mid Michigan",
+  "pickupCity": "Flint"
+ },
+ {
+  "sellerId": 126,
+  "searchFilterName": "OH, Chillicothe",
+  "searchFilterNameLong": "OH - Chillicothe - Goodwill Industries of South Central Ohio",
+  "pickupCity": "McArthur "
+ },
+ {
+  "sellerId": 168,
+  "searchFilterName": "MN, Duluth",
+  "searchFilterNameLong": "MN - Duluth - True North Goodwill",
+  "pickupCity": "Duluth"
+ },
+ {
+  "sellerId": 134,
+  "searchFilterName": "WI, Appleton",
+  "searchFilterNameLong": "WI - Appleton - Goodwill of North Central Wisconsin",
+  "pickupCity": "Appleton"
+ },
+ {
+  "sellerId": 145,
+  "searchFilterName": "VA, Fredericksburg",
+  "searchFilterNameLong": "VA - Fredericksburg - Rappahannock Goodwill Industries Inc.",
+  "pickupCity": "Fredericksburg"
+ },
+ {
+  "sellerId": 150,
+  "searchFilterName": "WY, Cheyenne",
+  "searchFilterNameLong": "WY - Cheyenne - Goodwill Industries of Wyoming, Inc.",
+  "pickupCity": "Cheyenne"
+ },
+ {
+  "sellerId": 164,
+  "searchFilterName": "TX, San Antonio",
+  "searchFilterNameLong": "TX - San Antonio - Goodwill Industries of San Antonio",
+  "pickupCity": "San Antonio"
+ },
+ {
+  "sellerId": 337,
+  "searchFilterName": "TN, Knoxville",
+  "searchFilterNameLong": "TN - Knoxville - Goodwill Industries-Knoxville, Inc.",
+  "pickupCity": "Knoxville"
+ },
+ {
+  "sellerId": 192,
+  "searchFilterName": "UT, Salt Lake City",
+  "searchFilterNameLong": "UT - Salt Lake City - SLC Metro Goodwill",
+  "pickupCity": "Salt Lake City"
+ },
+ {
+  "sellerId": 184,
+  "searchFilterName": "MD, Hagerstown",
+  "searchFilterNameLong": "MD - Hagerstown - Horizon Goodwill Industries",
+  "pickupCity": "Hagerstown"
+ },
+ {
+  "sellerId": 336,
+  "searchFilterName": "MI, Detroit - Green Works",
+  "searchFilterNameLong": "MI - Detroit - Green Works",
+  "pickupCity": "Detroit"
+ },
+ {
+  "sellerId": 198,
+  "searchFilterName": "WA, Post Falls",
+  "searchFilterNameLong": "WA – Post Falls – Goodwill Industries of the Inland Northwest – SpokanePF",
+  "pickupCity": "n/a"
+ },
+ {
+  "sellerId": 171,
+  "searchFilterName": "IA, Waterloo",
+  "searchFilterNameLong": "IA - Waterloo - Goodwill Industries of Northeast Iowa, Inc.",
+  "pickupCity": "Waterloo"
+ },
+ {
+  "sellerId": 201,
+  "searchFilterName": "AZ, Phoenix",
+  "searchFilterNameLong": "AZ - Phoenix - Goodwill of Central & Northern Arizona",
+  "pickupCity": "Phoenix"
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "name": "shopgoodwill-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for searching and browsing ShopGoodwill.com listings",
+  "type": "module",
+  "bin": {
+    "shopgoodwill-mcp": "dist/src/index.js"
+  },
+  "main": "dist/src/index.js",
+  "files": [
+    "dist/src"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/src/index.js",
+    "test": "tsc -p . && node --test dist/test/unit.test.js",
+    "live": "tsc -p . && node dist/test/live-check.js",
+    "record": "tsc -p . && node dist/test/record-fixtures.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  }
+}
