@@ -49,8 +49,9 @@ your browser ── sign-in page /login (password + TOTP) ───────�
 - **Single user.** The only identity is a scrypt password hash plus a TOTP secret in `secrets/auth.env`.
   Unauthenticated `/mcp` returns `401` with `WWW-Authenticate: Bearer resource_metadata=…`, which is how Claude
   discovers the login flow.
-- **Dynamic client registration is open but limited to Claude's redirect URIs** (claude.ai / claude.com callbacks
-  and loopback `localhost`/`127.0.0.1` callbacks), so nobody can register a client that sends codes elsewhere.
+- **Dynamic client registration is open but limited to Claude's redirect URIs** (claude.ai / claude.com callbacks)
+  and loopback callbacks for native MCP clients (Claude Code, mcp-remote, goose), so nobody can register a
+  client that sends codes elsewhere.
 - PKCE, 1 h access tokens, 30-day rotating refresh tokens with family revocation on reuse, a login throttle and a
   TOTP replay guard. Tokens and codes are stored only as SHA-256 hashes. Authorization headers, auth query strings
   and bodies are never logged.
