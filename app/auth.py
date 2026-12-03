@@ -1,9 +1,12 @@
 """Single-user OAuth 2.1 authorization server for shopgoodwill-mcp.
 
 Implements the MCP SDK's OAuthAuthorizationServerProvider:
-  - Dynamic Client Registration (RFC 7591), restricted to Claude's redirect URIs:
+  - Dynamic Client Registration (RFC 7591), restricted to Claude's redirect URIs
+    plus loopback callbacks for native MCP clients (RFC 8252):
       https://claude.ai/api/mcp/auth_callback, https://claude.com/api/mcp/auth_callback,
-      http://localhost:<any>/callback, http://127.0.0.1:<any>/callback  (Claude Code)
+      http://localhost:<any>/(callback|oauth/callback|oauth_callback),
+      http://127.0.0.1:<any>/(callback|oauth/callback|oauth_callback)
+    (Claude Code, mcp-remote, goose)
   - Authorization code + PKCE S256 (enforced by the SDK's token handler)
   - The /authorize step sends the browser to /login, where the ONE account
     (password + TOTP from the secrets file) must be entered. No other identity exists.
@@ -53,7 +56,7 @@ FIXED_REDIRECTS = {
     "https://claude.ai/api/mcp/auth_callback",
     "https://claude.com/api/mcp/auth_callback",
 }
-LOOPBACK = re.compile(r"^http://(localhost|127\.0\.0\.1)(:\d{1,5})?/(oauth/)?callback$")  # Claude Code; mcp-remote
+LOOPBACK = re.compile(r"^http://(localhost|127\.0\.0\.1)(:\d{1,5})?/(callback|oauth/callback|oauth_callback)$")  # Claude Code; mcp-remote; goose
 
 # login throttling
 FAIL_WINDOW = 900
@@ -115,7 +118,7 @@ class SingleUserProvider:
         if not uris or bad:
             log.warning("registration refused, redirect_uris=%s", uris)
             raise RegistrationError(error="invalid_redirect_uri",
-                                    error_description="Only Claude's redirect URIs are accepted by this server.")
+                                    error_description="Only Claude's redirect URIs and loopback MCP client callbacks are accepted.")
         self._gc()
         n = self.db.execute("SELECT COUNT(*) FROM clients").fetchone()[0]
         if n >= MAX_CLIENTS:
